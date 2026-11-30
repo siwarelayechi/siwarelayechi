@@ -11,8 +11,7 @@
 
 **Full remote · async-first collaboration across global time zones**
 
-*I turn messy, multi-source data into reliable, trusted data products —
-and I love building the pipelines, tests, and docs that keep them trustworthy.*
+*I turn messy, multi-source data into reliable, trusted data products and I love building the pipelines, tests, and docs that keep them trustworthy.*
 
 <br/>
 
@@ -45,7 +44,7 @@ mindset:     strong ownership · async-first collaboration · Agile/Scrum
 languages:   Arabic (native) · English (full pro) · French (full pro)
 ```
 
-I work best at the seam between **engineering, product, and analytics** — translating
+I work best at the seam between **engineering, product, and analytics** translating
 business needs into clean schemas, reliable pipelines, and well-documented data products
 that teams can actually trust. I've migrated complex Snowflake models to Databricks,
 modernized dbt pipelines, and hardened production data with automated quality checks.
@@ -106,51 +105,10 @@ modernized dbt pipelines, and hardened production data with automated quality ch
 
 </div>
 
----
-
-## 💼 Professional experience
-
-<details open>
-<summary><b>Data Engineer · Free2move</b> &nbsp;·&nbsp; <code>Apr 2025 – Present</code></summary>
-<br/>
-
-- Architected and scaled reliable transformation pipelines by **leading the migration of complex Snowflake models to Databricks**, refactoring dbt pipelines and post-hook logic to improve performance, reliability, and maintainability.
-- Built and maintained automated **ETL/ELT orchestration and testing** with dbt, Apache Airflow, and Databricks — enforcing data-quality checks, monitoring, and production stability.
-- Standardized core operational datasets across cloud environments (**AWS S3/Athena, Terraform**) to power internal analytics and speed up product delivery.
-- Partnered with data, product, and engineering stakeholders in **Agile/Scrum** to turn business needs into clean schemas, clear docs, and reliable data products.
-- Took **ownership of production support**, debugging, and incident resolution to keep critical pipelines dependable.
-
-</details>
-
-<details>
-<summary><b>Data Engineer · IKI Assurance</b> &nbsp;·&nbsp; <code>Jan 2024 – Apr 2025</code></summary>
-<br/>
-
-- Built, automated, and supported production **ETL pipelines with SSIS and SQL Server Agent** to consolidate financial and tax datasets across operational systems.
-- Tuned SQL queries and stored procedures in **SSMS** to improve processing efficiency for scalable analytical workloads.
-- Implemented **Python data-validation and cleansing** routines alongside **Git and Azure DevOps** workflows for reliability and release consistency.
-- Delivered **SSRS KPI and trend reports** to help stakeholders make informed business decisions.
-
-</details>
-
-<details>
-<summary><b>Data Engineer · DNEXT Intelligence SA</b> &nbsp;·&nbsp; <code>Feb 2021 – Jan 2024</code></summary>
-<br/>
-
-- Optimized and maintained **Snowflake ETL pipelines**, achieving a **40% increase in data-processing efficiency** and better data freshness/reliability downstream.
-- Engineered **multi-source ingestion and preprocessing** in Python (Pandas, PySpark) across relational databases, APIs, and semi-structured/flat files.
-- Established **data-quality audits and validation checks** across production pipelines for accuracy and trust.
-- Built interactive **Power BI (DAX)** dashboards with business and analytics stakeholders for strategic decision-making.
-
-</details>
-
----
-
 ## 🎓 Education & certifications
 
 - **Master of Science in Data Science** — *Graduated with Honors* · ISG, Higher Institute of Management of Tunis · `2019 – 2021`
 - **Bachelor's Degree in Management Information Systems** · ISG, Higher Institute of Management of Tunis · `2016 – 2019`
-- **Microsoft Certified: Azure Data Engineer Associate (DP-203)** · *In progress*
 - **IBM Developer Skills Network** (Cognitive Class): Big Data 101, Hadoop 101, Spark Fundamentals · `2020`
 
 ---
@@ -167,16 +125,15 @@ modernized dbt pipelines, and hardened production data with automated quality ch
 
 | Language | Proficiency |
 |----------|-------------|
-| 🇸🇦 Arabic  | Native |
-| 🇬🇧 English | Full professional proficiency |
-| 🇫🇷 French  | Full professional proficiency |
+| Arabic  | Native |
+| English | Full professional proficiency |
+| French  | Full professional proficiency |
 
 ---
 
 ## 🚀 Currently
 
 - 🔧 Modernizing **Snowflake → Databricks** and deepening **dbt + Airflow** best practices.
-- 📚 Studying for **Azure Data Engineering (DP-203)**.
 - 🏡 **Full remote** — open to async-first roles across global time zones.
 - 🤝 Interested in **data-engineering collaboration, mentorship, and community**.
 
@@ -188,7 +145,7 @@ I'm always happy to talk **data engineering, dbt, Databricks, or mentorship**.
 
 - 🐙 **GitHub:** [@siwarelayechi](https://github.com/siwarelayechi)
 <!-- Add your personal links (don't invent URLs):
-- 💼 **LinkedIn:** [YOUR_LINKEDIN_URL](YOUR_LINKEDIN_URL)
+- 💼 **LinkedIn:** [@siwarelayechi](https://www.linkedin.com/in/siwarayachi/)
 - 🌐 **Portfolio / Website:** [YOUR_SITE_URL](YOUR_SITE_URL)
 - 📧 **Email:** [YOUR_PERSONAL_EMAIL](mailto:YOUR_PERSONAL_EMAIL)
 -->
