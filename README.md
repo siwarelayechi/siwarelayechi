@@ -9,7 +9,7 @@
 
 ### Data Engineer · Lakehouse & Analytics Builder
 
-**Tunis, Tunisia 🇹🇳 · Relocating to Canada 🇨🇦 (prospective Permanent Resident)**
+**Full remote · async-first collaboration across global time zones**
 
 *I turn messy, multi-source data into reliable, trusted data products —
 and I love building the pipelines, tests, and docs that keep them trustworthy.*
@@ -40,7 +40,7 @@ experience:  3+ years building, modernizing & scaling data platforms
 focus:       lakehouse transformations · ELT/ETL orchestration · data quality
 stack:       Databricks · Apache Spark (PySpark) · dbt · Apache Airflow · SQL · Python
 cloud:       AWS (S3, Athena) · Terraform · Snowflake · Microsoft SQL Server
-location:    Tunis, Tunisia → relocating to Canada (prospective PR)
+remote:      full remote
 mindset:     strong ownership · async-first collaboration · Agile/Scrum
 languages:   Arabic (native) · English (full pro) · French (full pro)
 ```
@@ -111,7 +111,7 @@ modernized dbt pipelines, and hardened production data with automated quality ch
 ## 💼 Professional experience
 
 <details open>
-<summary><b>Data Engineer · Free2move</b> &nbsp;<i>(Remote)</i> &nbsp;·&nbsp; <code>Apr 2025 – Present</code></summary>
+<summary><b>Data Engineer · Free2move</b> &nbsp;·&nbsp; <code>Apr 2025 – Present</code></summary>
 <br/>
 
 - Architected and scaled reliable transformation pipelines by **leading the migration of complex Snowflake models to Databricks**, refactoring dbt pipelines and post-hook logic to improve performance, reliability, and maintainability.
@@ -123,7 +123,7 @@ modernized dbt pipelines, and hardened production data with automated quality ch
 </details>
 
 <details>
-<summary><b>Data Engineer · IKI Assurance</b> &nbsp;<i>(Tunis, Tunisia)</i> &nbsp;·&nbsp; <code>Jan 2024 – Apr 2025</code></summary>
+<summary><b>Data Engineer · IKI Assurance</b> &nbsp;·&nbsp; <code>Jan 2024 – Apr 2025</code></summary>
 <br/>
 
 - Built, automated, and supported production **ETL pipelines with SSIS and SQL Server Agent** to consolidate financial and tax datasets across operational systems.
@@ -134,7 +134,7 @@ modernized dbt pipelines, and hardened production data with automated quality ch
 </details>
 
 <details>
-<summary><b>Data Engineer · DNEXT Intelligence SA</b> &nbsp;<i>(Geneva, Switzerland · Remote)</i> &nbsp;·&nbsp; <code>Feb 2021 – Jan 2024</code></summary>
+<summary><b>Data Engineer · DNEXT Intelligence SA</b> &nbsp;·&nbsp; <code>Feb 2021 – Jan 2024</code></summary>
 <br/>
 
 - Optimized and maintained **Snowflake ETL pipelines**, achieving a **40% increase in data-processing efficiency** and better data freshness/reliability downstream.
@@ -177,14 +177,14 @@ modernized dbt pipelines, and hardened production data with automated quality ch
 
 - 🔧 Modernizing **Snowflake → Databricks** and deepening **dbt + Airflow** best practices.
 - 📚 Studying for **Azure Data Engineering (DP-203)**.
-- 🌎 **Relocating to Canada** as a prospective Permanent Resident — open to async-first roles across global time zones.
+- 🏡 **Full remote** — open to async-first roles across global time zones.
 - 🤝 Interested in **data-engineering collaboration, mentorship, and community**.
 
 ---
 
 ## 📫 Let's connect
 
-I'm always happy to talk **data engineering, dbt, Databricks, mentorship, or relocation**.
+I'm always happy to talk **data engineering, dbt, Databricks, or mentorship**.
 
 - 🐙 **GitHub:** [@siwarelayechi](https://github.com/siwarelayechi)
 <!-- Add your personal links (don't invent URLs):
