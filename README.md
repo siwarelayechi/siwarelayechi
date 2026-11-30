@@ -123,11 +123,42 @@ modernized dbt pipelines, and hardened production data with automated quality ch
 
 ## 🌍 Languages
 
-| Language | Proficiency |
-|----------|-------------|
-| Arabic  | Native |
-| English | Full professional proficiency |
-| French  | Full professional proficiency |
+<div align="center">
+
+### 🗣️ Three languages · one native · two professional
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+🇸🇦<br/>
+**Arabic**<br/>
+<kbd>native</kbd><br/>
+مرحبا
+
+</td>
+<td align="center" width="33%">
+
+🇬🇧<br/>
+**English**<br/>
+<kbd>full professional</kbd><br/>
+hello
+
+</td>
+<td align="center" width="33%">
+
+🇫🇷<br/>
+**French**<br/>
+<kbd>full professional</kbd><br/>
+bonjour
+
+</td>
+</tr>
+</table>
+
+*I work, present, and collaborate across all three — with native ease in Arabic and full professional proficiency in English & French.*
+
+</div>
 
 ---
 
