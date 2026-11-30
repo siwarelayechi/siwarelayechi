@@ -37,9 +37,6 @@ name:        Siwar Ayachi
 role:        Data Engineer
 experience:  3+ years building, modernizing & scaling data platforms
 focus:       lakehouse transformations · ELT/ETL orchestration · data quality
-stack:       Databricks · Apache Spark (PySpark) · dbt · Apache Airflow · SQL · Python
-cloud:       AWS (S3, Athena) · Terraform · Snowflake · Microsoft SQL Server
-remote:      full remote
 mindset:     strong ownership · async-first collaboration · Agile/Scrum
 languages:   Arabic (native) · English (full pro) · French (full pro)
 ```
@@ -133,7 +130,7 @@ modernized dbt pipelines, and hardened production data with automated quality ch
 
 🇸🇦<br/>
 **Arabic**<br/>
-<kbd>native</kbd><br/>
+native<br/>
 مرحبا
 
 </td>
@@ -156,7 +153,7 @@ bonjour
 </tr>
 </table>
 
-*I work, present, and collaborate across all three — with native ease in Arabic and full professional proficiency in English & French.*
+*I work, present, and collaborate across all three with native ease.*
 
 </div>
 
@@ -175,8 +172,9 @@ bonjour
 I'm always happy to talk **data engineering, dbt, Databricks, or mentorship**.
 
 - 🐙 **GitHub:** [@siwarelayechi](https://github.com/siwarelayechi)
-<!-- Add your personal links (don't invent URLs):
 - 💼 **LinkedIn:** [@siwarelayechi](https://www.linkedin.com/in/siwarayachi/)
+<!-- Add your personal links (don't invent URLs):
+
 - 🌐 **Portfolio / Website:** [YOUR_SITE_URL](YOUR_SITE_URL)
 - 📧 **Email:** [YOUR_PERSONAL_EMAIL](mailto:YOUR_PERSONAL_EMAIL)
 -->
